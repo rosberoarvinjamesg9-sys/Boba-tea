@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boba Tea | About</title>  
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.1/dist/dotlottie-wc.js" type="module"></script>
+</head>
+<body>
+<!-- Loading screen -->
+<div id="loading-screen" style="display:flex;">
+  <dotlottie-wc 
+    src="https://lottie.host/6e9401a9-9d52-4b33-ab13-30a4428713ee/tMXwA0pWSW.lottie" 
+    style="width: 300px; height: 300px" 
+    autoplay 
+    loop>
+  </dotlottie-wc>
+</div>
+
+<!-- Site content (hidden until loader is done) -->
+<div id="site-content" style="display:none;">
+  <!-- Your nav bar + page content goes here -->
+</div>
+  <!-- Navigation Bar -->
+   
+
+  <!-- Navigation Bar -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="product.html">Product</a></li>
+      <li><a href="service.html">Service</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+  <section>
+    <p>At Boba tea, we always want to make sure every customer walks out of the store happy.
+      <br> We strive to bring delights to with every box of donuts,
+       <br> every drink, or every Korean corndog we make 
+    </p>
+  </section>
+   <script>
+  // Show loader when leaving page
+  document.querySelectorAll("nav a").forEach(link => {
+    link.addEventListener("click", function(e) {
+      e.preventDefault(); // stop instant navigation
+      const target = this.href; // store target page
+
+      // Hide site content and show loader
+      document.getElementById("site-content").style.display = "none";
+      document.getElementById("loading-screen").style.display = "flex";
+
+      // Wait 3 seconds before going to the next page
+      setTimeout(() => {
+        window.location.href = target;
+      }, 1000); // 3000ms = 3 seconds
+    });
+  });
+
+  // On page load, hide loader after 3 seconds and show content
+  window.addEventListener("load", function() {
+    setTimeout(() => {
+      document.getElementById("loading-screen").style.display = "none";
+      document.getElementById("site-content").style.display = "block";
+    }, 1000); // always show animation for 3s
+  });
+</script>
+</body>
+</html>

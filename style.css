@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("1.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  text-align: center;
+}
+
+/* Nav Bar */
+nav {
+  display: flex;
+  justify-content: top left; /* center the whole nav horizontally */
+  margin-top: 20px;
+}
+
+nav ul {
+   list-style: none;
+  display: flex;
+  gap: 20px; /* space between buttons */
+  margin: 0;
+  padding: 5px 5px;
+}
+
+nav ul li {
+  margin: 0;
+}
+h2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;    /* right align horizontally */
+  justify-content: center;  /* center vertically */
+  min-height: 1vh;         /* adjust as needed */
+  text-align: top center right;        /* right align text */
+  padding-right: 50vw;      /* space from right edge */
+}
+h1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;    /* right align horizontally */
+  justify-content: center;  /* center vertically */
+  min-height: 1vh;         /* adjust as needed */
+  text-align: top center left;        /* right align text */
+  padding-right: 60vw;      /* space from right edge */
+}
+p1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;    /* right align horizontally */
+  justify-content: center;  /* center vertically */
+  min-height: 1vh;         /* adjust as needed */
+  text-align: top center right;        /* right align text */
+  padding-right: 35vw;      /* space from right edge */
+}
+header {
+  text-align: left;
+  padding-right: 40vw;
+  margin-top: 0;
+  max-width: 1,500px;
+  margin-left: auto;
+  line-height: 5;   /* add gap between lines */
+}
+
+.product-images {
+  display: flex;
+  flex-direction: row;
+  align-items: center;    /* center images horizontally */
+  justify-content: center;
+  gap: 60px;              /* space between images */
+  margin: 40px auto;
+}
+
+.product-img {
+  width: 300px;
+  border-radius: 20px;
+  display: block;
+}
+
+nav ul li a {
+   color: white;
+  text-decoration: none;
+  font-size: 22px;
+  font-family: 'Libre Caslon Display', serif;
+  font-weight: normal;
+  transition: 0.3s;
+  padding: 5px 10px; /* space around text */
+  border-radius: 10px; /* small rounding for hover effect */
+}
+
+nav ul li a:hover {
+  background-color: white;
+  color: rgb(12, 12, 12);
+}
+#loading-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgb(26, 26, 29); /* or any background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
